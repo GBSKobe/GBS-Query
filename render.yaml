@@ -1,0 +1,17 @@
+# Render blueprint — free-tier deployment for GTM Data Query.
+# Connect the repo at https://dashboard.render.com → New → Blueprint.
+services:
+  - type: web
+    name: gtm-data-query
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: GOOGLE_API_KEY
+        sync: false          # set the value in the Render dashboard (never in git)
+      - key: SMTP_USER
+        sync: false
+      - key: SMTP_PASS
+        sync: false
+      - key: USAGE_EMAIL_TO
+        value: kobe@goldenbridgestrategies.com

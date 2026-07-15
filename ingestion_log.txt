@@ -1,0 +1,454 @@
+/Users/kobe/Library/Python/3.9/lib/python/site-packages/urllib3/__init__.py:35: NotOpenSSLWarning: urllib3 v2 only supports OpenSSL 1.1.1+, currently the 'ssl' module is compiled with 'LibreSSL 2.8.3'. See: https://github.com/urllib3/urllib3/issues/3020
+  warnings.warn(
+
+=== Strategic Plans ===
+  Strategic plan: Bear Valley Community Healthcare District
+    [skip] https://bbccsd.org/images/DOWNLOADS/HUMAN_RESOURCES/5YR_SP/5Yr_Strateg — 403 Client Error: Forbidden for url: https://bbccsd.org/images/DOWNLOADS/HUMAN_RESOURCES/5YR_SP/5Yr_Strategic_Plan_2024.pdf
+  Strategic plan: County Of San Mateo - Health
+/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:   0%|          | 0.00/79.3M [00:00<?, ?iB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:   0%|          | 68.0k/79.3M [00:00<02:49, 491kiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:   0%|          | 289k/79.3M [00:00<01:21, 1.01MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:   1%|          | 850k/79.3M [00:00<00:31, 2.64MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:   2%|▏         | 1.91M/79.3M [00:00<00:17, 4.52MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:   4%|▍         | 3.14M/79.3M [00:00<00:11, 6.76MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:   8%|▊         | 6.32M/79.3M [00:00<00:05, 13.6MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  13%|█▎        | 10.3M/79.3M [00:00<00:03, 18.2MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  18%|█▊        | 14.1M/79.3M [00:01<00:03, 22.5MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  21%|██        | 16.3M/79.3M [00:01<00:03, 19.3MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  24%|██▍       | 18.9M/79.3M [00:01<00:03, 20.1MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  28%|██▊       | 21.9M/79.3M [00:01<00:02, 22.5MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  33%|███▎      | 25.8M/79.3M [00:01<00:02, 27.2MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  36%|███▌      | 28.5M/79.3M [00:01<00:02, 26.6MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  39%|███▉      | 31.2M/79.3M [00:01<00:02, 24.8MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  43%|████▎     | 33.9M/79.3M [00:01<00:01, 25.0MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  46%|████▌     | 36.3M/79.3M [00:02<00:02, 22.2MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  50%|████▉     | 39.6M/79.3M [00:02<00:01, 25.4MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  53%|█████▎    | 42.2M/79.3M [00:02<00:01, 25.6MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  58%|█████▊    | 45.7M/79.3M [00:02<00:01, 27.7MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  62%|██████▏   | 49.0M/79.3M [00:02<00:01, 26.8MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  67%|██████▋   | 52.8M/79.3M [00:02<00:00, 30.2MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  71%|███████▏  | 56.7M/79.3M [00:02<00:00, 31.6MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  75%|███████▌  | 59.8M/79.3M [00:02<00:00, 30.7MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  79%|███████▉  | 63.0M/79.3M [00:02<00:00, 31.3MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  83%|████████▎ | 66.1M/79.3M [00:03<00:00, 17.4MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  86%|████████▌ | 68.4M/79.3M [00:03<00:00, 16.2MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  90%|█████████ | 71.5M/79.3M [00:03<00:00, 19.2MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  94%|█████████▍| 74.6M/79.3M [00:03<00:00, 21.9MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz:  97%|█████████▋| 77.1M/79.3M [00:03<00:00, 22.3MiB/s]/Users/kobe/.cache/chroma/onnx_models/all-MiniLM-L6-v2/onnx.tar.gz: 100%|██████████| 79.3M/79.3M [00:03<00:00, 21.4MiB/s]
+invalid pdf header: b'     '
+EOF marker not found
+invalid pdf header: b'<!doc'
+EOF marker not found
+invalid pdf header: b'<html'
+EOF marker not found
+EOF marker not found
+invalid pdf header: b'\r\n\r\n\r'
+EOF marker not found
+invalid pdf header: b'\r\n<!D'
+EOF marker not found
+Ignoring wrong pointing object 8 0 (offset 0)
+Ignoring wrong pointing object 10 0 (offset 0)
+Ignoring wrong pointing object 12 0 (offset 0)
+Ignoring wrong pointing object 14 0 (offset 0)
+Ignoring wrong pointing object 16 0 (offset 0)
+Ignoring wrong pointing object 18 0 (offset 0)
+Ignoring wrong pointing object 20 0 (offset 0)
+Ignoring wrong pointing object 22 0 (offset 0)
+invalid pdf header: b'<!DOC'
+EOF marker not found
+invalid pdf header: b'<!DOC'
+EOF marker not found
+invalid pdf header: b'<!DOC'
+EOF marker not found
+invalid pdf header: b'<!DOC'
+EOF marker not found
+invalid pdf header: b'<!DOC'
+EOF marker not found
+invalid pdf header: b'\n<!DO'
+EOF marker not found
+invalid pdf header: b'<!DOC'
+EOF marker not found
+invalid pdf header: b'<!DOC'
+EOF marker not found
+invalid pdf header: b'<!DOC'
+EOF marker not found
+invalid pdf header: b'<!DOC'
+EOF marker not found
+invalid pdf header: b'<!DOC'
+EOF marker not found
+invalid pdf header: b'<!DOC'
+EOF marker not found
+    ✓ 19 chunks
+  Strategic plan: El Camino Hospital
+    [skip] https://www.zoglinforelcaminohospital.org/strategy — Stream has ended unexpectedly
+  Strategic plan: Hazel Hawkins Memorial Hospital
+    [skip] https://sanbenito.com/county-outlines-business-plan-for-hazel-hawkins/ — Stream has ended unexpectedly
+  Strategic plan: James Lick High School
+    ✓ 5 chunks
+  Strategic plan: Kaweah Delta Health Care District
+    [skip] https://www.kaweahhealth.org/documents/board-meetings/2024%20board%20c — 404 Client Error: Not Found for url: https://www.kaweahhealth.org/documents/board-meetings/2024%20board%20committee/03.13.2024-Strategic-Planning-Board-Committee.pdf
+  Strategic plan: Northern Inyo Healthcare District
+    [skip] https://www.dhcs.ca.gov/provgovpart/Documents/PRIME/Approved_5-Year_PR — Stream has ended unexpectedly
+  Strategic plan: Tri-City Medical Center
+    [skip] https://www.tricitymed.org/about-us/who-we-are/mission-vision-values/. — 404 Client Error: Not Found for url: https://tricitymed.org/about-us/who-we-are/mission-vision-values/
+  Strategic plan: Uci Medical Center
+    [skip] https://www.ucihealth.org/-/media/files/pdf/about/2019_implementation_ — Stream has ended unexpectedly
+  Strategic plan: University Of California San Diego Medical Center
+    [skip] https://health.ucsd.edu/about-us/strategy/ — Stream has ended unexpectedly
+  Strategic plan: Allan Hancock College
+    ✓ 16 chunks
+  Strategic plan: American River College
+    ✓ 22 chunks
+  Strategic plan: Antelope Valley College
+    ✓ 1 chunks
+  Strategic plan: Bakersfield College
+    [skip] https://do-prod-webteam-drupalfiles.s3-us-west-2.amazonaws.com/bcedu/s — 403 Client Error: Forbidden for url: https://do-prod-webteam-drupalfiles.s3-us-west-2.amazonaws.com/bcedu/s3fs-public/2021-2024-Strategic-Directions.pdf
+  Strategic plan: Barstow Community College District
+    [skip] https://www.barstow.edu/about-bcc/institutional-effectiveness/strategi — Stream has ended unexpectedly
+  Strategic plan: Butte College
+    [skip] https://www.butte.edu/community/about/pba/strategic_direction.html — Stream has ended unexpectedly
+  Strategic plan: Cabrillo College
+    [skip] https://www.cabrillo.edu/pro/pro-planning-page/ — Stream has ended unexpectedly
+  Strategic plan: Cal Poly State Univ-San Luis Obispo
+    [skip] https://www.calpoly.edu/sites/calpoly.edu/files/2020-03/ADA_strategic_ — 404 Client Error: Not Found for url: https://www.calpoly.edu/sites/calpoly.edu/files/2020-03/ADA_strategic_plan_text032320.pdf
+  Strategic plan: California Polytechnic State University
+    ✓ 12 chunks
+  Strategic plan: California State Polytechnic University Pomona
+    ✓ 12 chunks
+  Strategic plan: California State University - Bakersfield
+    [skip] https://www.csub.edu/strategicplan/ — Stream has ended unexpectedly
+  Strategic plan: California State University Channel Islands
+    [skip] https://www.calstate.edu/csu-system/why-the-csu-matters/graduation-ini — 403 Client Error: Forbidden for url: https://www.calstate.edu/csu-system/why-the-csu-matters/graduation-initiative-2025/Campus%20Plans/channel-islands-campus-plan.pdf
+  Strategic plan: California State University Channel Islands
+    [skip] https://www.calstate.edu/csu-system/why-the-csu-matters/graduation-ini — 403 Client Error: Forbidden for url: https://www.calstate.edu/csu-system/why-the-csu-matters/graduation-initiative-2025/Campus%20Plans/channel-islands-campus-plan.pdf
+  Strategic plan: California State University East Bay
+    [skip] https://www.csueastbay.edu/futuredirections/ — Stream has ended unexpectedly
+  Strategic plan: California State University Los Angeles
+    [skip] https://www.calstatela.edu/strategicplan — Stream has ended unexpectedly
+  Strategic plan: California State University Sacramento
+    ✓ 21 chunks
+  Strategic plan: California State University Sacramento
+    ✓ 21 chunks
+  Strategic plan: California State University, San Bernardino
+    [skip] https://www.csusb.edu/strategic-plan — Stream has ended unexpectedly
+  Strategic plan: California State University-Chico
+    [skip] https://www.csuchico.edu/pres/_assets/documents/stategic-plan-2019-202 — 404 Client Error: Not Found for url: https://www.csuchico.edu/pres/_assets/documents/stategic-plan-2019-2024.pdf
+  Strategic plan: California State University-Dominguez Hills
+    [skip] https://www.csudh.edu/president/strategic-planning/ — Stream has ended unexpectedly
+  Strategic plan: California State University-Fresno
+    [skip] https://president.fresnostaten.edu/strategic-plan/documents/2023-29-st — HTTPSConnectionPool(host='president.fresnostaten.edu', port=443): Max retries exceeded with url: /strategic-plan/documents/2023-29-strategic-plan.pdf (Caused by NameResolutionError("HTTPSConnection(host='president.fresnostaten.edu', port=443): Failed to resolve 'president.fresnostaten.edu' ([Errno 8] nodename nor servname provided, or not known)"))
+  Strategic plan: California State University-Fullerton
+    ✓ 31 chunks
+  Strategic plan: California State University-Long Beach
+    [skip] https://www.csulb.edu/beach-2030 — Stream has ended unexpectedly
+  Strategic plan: California State University-Northridge
+    [skip] https://w2.csun.edu/about/road-map-future — Stream has ended unexpectedly
+  Strategic plan: California State University-San Marcos
+    ✓ 7 chunks
+  Strategic plan: California State University-Stanislaus
+    ✓ 24 chunks
+  Strategic plan: Cerro Coso Community College
+    ✓ 11 chunks
+  Strategic plan: Chabot-Las Positas Community College District
+    ✓ 50 chunks
+  Strategic plan: Chaffey College
+    ✓ 10 chunks
+  Strategic plan: Citrus College
+    [skip] https://www.citruscollege.edu/admin/planning/Documents/Plans/Strategic — 404 Client Error: Not Found for url: https://www.citruscollege.edu/admin/planning/Documents/Plans/StrategicPlan2021-2026.pdf
+  Strategic plan: City College Of San Francisco
+    ✓ 21 chunks
+  Strategic plan: Clovis Community College
+    [skip] https://www.cloviscollege.edu/about/college-planning/four-year-strateg — Stream has ended unexpectedly
+  Strategic plan: Coast Community College District
+    [skip] https://www.cccd.edu/aboutus/masterplanning.html — Stream has ended unexpectedly
+  Strategic plan: Coastline Community College
+    [skip] https://documents.coastline.edu/research%20and%20planning/__CollegePla — 404 Client Error: Not Found for url: https://documents.coastline.edu/research%20and%20planning/__CollegePlans/Vision%202025%20Coastline%20College%20Integrated%20Plan.pdf
+  Strategic plan: College Of The Desert
+    ✓ 15 chunks
+  Strategic plan: College Of The Redwoods
+    [skip] https://www.redwoods.edu/Portals/222/2022-2032_CR_EMP.pdf — 404 Client Error: Not Found for url: https://www.redwoods.edu/Portals/222/2022-2032_CR_EMP.pdf
+  Strategic plan: Columbia College
+    ✓ 14 chunks
+  Strategic plan: Contra Costa Community College District
+    [skip] https://www.4cd.edu/research/strategic-planning/District%20Strategic%2 — 404 Client Error: Not Found for url: https://www.4cd.edu/research/strategic-planning/District%20Strategic%20Plan%202020-2025.pdf
+  Strategic plan: Crafton Hills College
+    [skip] https://www.craftonhills.edu/visitors-and-alumni/giving-to-chc/about-t — 404 Client Error: Not Found for url: https://www.craftonhills.edu/visitors-and-alumni/giving-to-chc/about-the-foundation/plan.pdf
+  Strategic plan: Cuesta College
+    ✓ 8 chunks
+
+=== BCPs ===
+  BCP BCP6227: Business, Consumer Services and Housing Agency - Information
+    ✓ 9 chunks
+  BCP BCP6257: Information Technology Staff "CYBER Security"
+    ✓ 8 chunks
+  BCP BCP6259: Antitrust Gasoline Pricing, Agriculture, and Technology Enfo
+    ✓ 13 chunks
+  BCP BCP6266: Business Modernization Cohort 1 and 2 "CC'D ONLINE PAYMENT, 
+    ✓ 16 chunks
+  BCP BCP6275: Information Security (AB 2135)
+    ✓ 5 chunks
+  BCP BCP6304: Help America Vote Act -VoteCal "SECURITY AND CLOUD COSTS"
+    ✓ 6 chunks
+  BCP BCP6313: Creation of Information Security and Privacy Office
+    ✓ 6 chunks
+  BCP BCP6322: eDiscovery Ongoing Needs "eDiscovery program to manage its e
+    ✓ 7 chunks
+  BCP BCP6348: Enterprise Data to Revenue Project 2 
+    ✓ 31 chunks
+  BCP BCP6352: Return Processing Technology Support 
+    ✓ 16 chunks
+  BCP BCP6353: Technology Expansion for Business Entities Refundable Credit
+    ✓ 6 chunks
+  BCP BCP6356: IT Security and Staffing
+    ✓ 8 chunks
+  BCP BCP6358: Information Technology System Development Workload 
+    ✓ 13 chunks
+  BCP BCP6430: Website Development to Enhance Digital Communications 
+    ✓ 6 chunks
+  BCP BCP6449: Enforcement Investigation and eDiscovery Software Applicatio
+    ✓ 5 chunks
+  BCP BCP6458: Office of Technology and Innovation -Information Security Re
+    ✓ 7 chunks
+  BCP BCP6475: Emerging Threats Information Management System
+    ✓ 10 chunks
+  BCP BCP6476: Information Technology Enterprise Transition Support
+    ✓ 8 chunks
+  BCP BCP6537: IT Security and IT Contract Funding
+    ✓ 5 chunks
+  BCP BCP6556: Procurement Division E-Marketplace Implementation "DEVELOP O
+    ✓ 11 chunks
+  BCP BCP6570: Cyber Security
+    ✓ 10 chunks
+  BCP BCP6573: Information Technology and Security Unit
+    ✓ 10 chunks
+  BCP BCP6574: Maintenance and Operations of Infectious Diseases Data Syste
+    ✓ 7 chunks
+  BCP BCP6589: Cal/OSHA Data Modernization Project
+    ✓ 6 chunks
+  BCP BCP6591: Information Technology Preparedness for the New Labor Agency
+    ✓ 9 chunks
+  BCP BCP6592: Information Technology Preparedness for the New Labor Agency
+    ✓ 9 chunks
+  BCP BCP6593: Information Technology Preparedness for the New Labor Agency
+    ✓ 9 chunks
+  BCP BCP6594: Information Technology Preparedness for the New Labor Agency
+    ✓ 9 chunks
+  BCP BCP6595: Information Technology Preparedness for the New Labor Agency
+    ✓ 9 chunks
+  BCP BCP6613: Server Room and Telecommunications Closets Ongoing Maintenan
+    ✓ 5 chunks
+  BCP BCP6614: CalRecycle Integrated Information System (CRIIS)
+    ✓ 9 chunks
+  BCP BCP6618: Transportation electrification: electrical distribution grid
+    ✓ 7 chunks
+  BCP BCP6648: COVID-19 Website Transition and Information Technology Resou
+    ✓ 7 chunks
+  BCP BCP6664: The Master Plan for Aging, Phase III Ã¢â¬â Infrastructure
+    ✓ 9 chunks
+  BCP BCP6665: Assembly Bill (AB) 1704 Ã¢â¬â Limited Podiatric Radiograp
+    ✓ 4 chunks
+  BCP BCP6673: Electronic Visit Verification Phase II
+    ✓ 13 chunks
+  BCP BCP6675: Electronic Visit Verification Phase II 
+    ✓ 13 chunks
+  BCP BCP6676: Case Management Information and Payrolling System
+    ✓ 11 chunks
+  BCP BCP6724: WorkersÃ¢â¬â¢ Compensation Information System Upgrade
+    ✓ 4 chunks
+  BCP BCP6754: Transportation System Network Replacement 
+    ✓ 11 chunks
+  BCP BCP6760: Food and Agriculture Sector and Water and Wastewater Sector 
+    ✓ 6 chunks
+  BCP BCP6762: Enterprise Data Governance Technology Solution Stage 4
+    ✓ 12 chunks
+  BCP BCP6764: School Cybersecurity (AB 2355)
+    ✓ 14 chunks
+  BCP BCP6769: School Cybersecurity (AB 2355)
+    ✓ 14 chunks
+  BCP BCP6770: School Cybersecurity (AB 2355)
+    ✓ 14 chunks
+  BCP BCP6777: Information Security Office Support
+    ✓ 8 chunks
+  BCP BCP6781: Broadcom Computer Associates (CA) Integrated Database Manage
+    ✓ 4 chunks
+  BCP BCP6785: California Cybersecurity Integration Center 
+    ✓ 27 chunks
+  BCP BCP6787: California Cybersecurity Integration Center 
+    ✓ 27 chunks
+  BCP BCP6787: California Cybersecurity Integration Center
+    ✓ 27 chunks
+  BCP BCP6788: California Cybersecurity Integration Center
+    ✓ 27 chunks
+  BCP BCP6804: California Emergency Medical Services Data Resource System
+    ✓ 9 chunks
+  BCP BCP6822: State and Local Cybersecurity Grant Program
+    ✓ 4 chunks
+  BCP BCP6841: Carbon Capture, Removal, Utilization and Storage Program (SB
+    ✓ 23 chunks
+  BCP BCP6844: Lead and Copper Rule Revision Regulation Implementation and 
+    ✓ 11 chunks
+  BCP BCP6872: CalRecycle Integrated Information System (CRIIS)
+    ✓ 6 chunks
+  BCP BCP6880: Firearms IT Systems Modernization (FITSM) Project
+    ✓ 19 chunks
+  BCP BCP6898: Security and Access Management 
+    ✓ 9 chunks
+  BCP BCP6899: Digital Workflow Management/Low-Code Platform
+    ✓ 13 chunks
+  BCP BCP6901: Film and Television Tax Credit Administration 
+    ✓ 7 chunks
+  BCP BCP6904: Cybersecurity Software Licensing "CONTINUIS SCANING, HARDWAR
+    ✓ 11 chunks
+  BCP BCP6905: Office of the Agency Information Officer and Office of Syste
+    ✓ 24 chunks
+  BCP BCP6907: California Emergency Medical Services Information System Mai
+    ✓ 8 chunks
+  BCP BCP6961: Information Security (AB 2135)
+    ✓ 7 chunks
+  BCP BCP6968: Cybersecurity 
+    ✓ 4 chunks
+  BCP BCP7005: Information Technology Unit
+    ✓ 9 chunks
+  BCP BCP7021: CalAIM Justice-Involved Initiative - Medi-Cal Reimbursement 
+    ✓ 11 chunks
+  BCP BCP7024: eDiscovery Ongoing Needs " Data, data retention"
+    ✓ 6 chunks
+  BCP BCP7031: Technical Adjustment: Reappropriation of CalRecycle Integrat
+    ✓ 2 chunks
+  BCP BCP7038: Broadcom Computer Associates (CA) Integrated Database Manage
+    ✓ 5 chunks
+  BCP BCP7047: Firearms Information Technology System (FITSM) Project
+    ✓ 4 chunks
+  BCP BCP7061: Expansion of the Statewide Tele-Mental Health Program "DATA 
+    ✓ 32 chunks
+  BCP BCP7062: Electronic Physician Order for Life Sustaining Treatment Reg
+    ✓ 9 chunks
+  BCP BCP7073: Direct Deposit Implementation 
+    ✓ 8 chunks
+  BCP BCP7084: Office of Information Security Cal-Secure Unified Integrated
+    ✓ 8 chunks
+  BCP BCP7649: Firearms IT Systems Modernization Project 
+    ✓ 15 chunks
+  BCP BCP7635: Central Registry Replacement and CEMSIS (California Emergenc
+    ✓ 9 chunks
+  BCP BCP7634: Central Registry Replacement and CEMSIS (California Emergenc
+    ✓ 9 chunks
+  BCP BCP7606: Digital eXperience Platform (DXP) Project 
+    ✓ 19 chunks
+  BCP BCP7577: Maintenance of County Expense Claim Reporting Information Sy
+    ✓ 7 chunks
+  BCP BCP7563: Data Compliance
+    ✓ 20 chunks
+  BCP BCP7516: Reappropriation of Administrative Support and Ongoing Inform
+    ✓ 5 chunks
+  BCP BCP7508: Information Technology Security and Workload 
+    ✓ 18 chunks
+  BCP BCP7505: Climate Corporate Data Accountability Act
+    ✓ 11 chunks
+  BCP BCP7479: Digital Financial Asset Law(AB 39)
+    ✓ 39 chunks
+  BCP BCP7445: State and Local Cybersecurity Grant Program Funding Authorit
+    ✓ 4 chunks
+  BCP BCP7410: Budget Augmentation for California Department of Technology 
+    ✓ 4 chunks
+  BCP BCP7408: Commercial Driver License Information System (CDLIS) Complia
+    ✓ 6 chunks
+  BCP BCP7401: California Department of Technology (CDT) Rate Increase Supp
+    ✓ 3 chunks
+  BCP BCP7332: Information Security Compliance 
+    ✓ 3 chunks
+  BCP BCP7327: Technology Modernization and Security   
+    ✓ 5 chunks
+  BCP BCP7324: Information Technology Workload Adjustment 
+    ✓ 16 chunks
+  BCP BCP7305: Security Architecture Compliance Assessment 
+    ✓ 6 chunks
+  BCP BCP7275: Maintenance and Operations Support for the Surveillance and 
+    ✓ 8 chunks
+  BCP BCP7246: California Emergency Medical Services Information System Mai
+    ✓ 4 chunks
+  BCP BCP7240: Information Security and Privacy Office Staffing
+    ✓ 6 chunks
+  BCP BCP7221: IT Asset Tracking and Management System 
+    ✓ 4 chunks
+  BCP BCP7216: Public Works Information Technology System Enhancements
+    ✓ 7 chunks
+  BCP BCP7209: Cal/OSHA Data Modernization Project
+    ✓ 5 chunks
+  BCP BCP7205: Cybersecurity Program Resources 
+    ✓ 7 chunks
+  BCP BCP7197: Institutionalizing the California Integrated Travel Project 
+    ✓ 11 chunks
+  BCP BCP7192: Enterprise Data Governance Technology Solution Implementatio
+    ✓ 24 chunks
+  BCP BCP7189: Transportation System Network Replacement
+    ✓ 8 chunks
+  BCP BCP7185:  Enterprise Data Storage Expansion
+    ✓ 8 chunks
+  BCP BCP7184: Enterprise Data to Revenue Project 2 
+    ✓ 25 chunks
+  BCP BCP7172: BreEZe System Maintenance and Credit Card Funding
+    ✓ 7 chunks
+  BCP BCP7164: IT Maintenance and Operations and File Conversion
+    ✓ 18 chunks
+  BCP BCP7145: Information Technology Security Enhancements 
+    ✓ 5 chunks
+  BCP BCP7120: CalRecycle Integrated Information System (CRIIS) 
+    ✓ 5 chunks
+  BCP BCP8252: California Crash Data System Modernization Program
+    ✓ 4 chunks
+  BCP BCP7840: IT Enhancement Resource Shift to CalHHS
+    ✓ 4 chunks
+  BCP BCP7892: Right-Sizing IT Procurement, Contracting & Business Technolo
+    ✓ 8 chunks
+  BCP BCP7729: Information Technology Security Unit Workload
+    ✓ 9 chunks
+  BCP BCP7733: Firearms IT Systems Modernization Project
+    ✓ 20 chunks
+  BCP BCP7861: Operational Technology and Data Integration
+    ✓ 12 chunks
+  BCP BCP8292: Enterprise Services and Data Management (ESDM) Solution Reap
+    ✓ 7 chunks
+  BCP BCP7957: Healthcare Payments Data Program Long-Term Funding
+    ✓ 9 chunks
+  BCP BCP7912: Continuation of Cybersecurity Staffing, Security Audit Loggi
+    ✓ 11 chunks
+  BCP BCP8198: State and Local Cybersecurity Grant Program Funding Authorit
+    ✓ 4 chunks
+  BCP BCP8241: Help America Vote Act  2025 Election Security Federal Grant 
+    ✓ 4 chunks
+  BCP BCP7747: Office of General Counsel Information Security Workload
+    ✓ 6 chunks
+  BCP BCP7754: Security and Infrastructure Remediation
+    ✓ 11 chunks
+  BCP BCP8132: Enterprise Risk Management: Cybersecurity, Patient Privacy, 
+    ✓ 5 chunks
+  BCP BCP8107: Multipurpose Senior Services Program Case Management Softwar
+    ✓ 8 chunks
+  BCP BCP8281: Digital eXperience Platform (DXP) Project  Vendor Support
+    ✓ 19 chunks
+  BCP BCP8014: California Electronic Visit Verification (CalEVV) Resources
+    ✓ 12 chunks
+  BCP BCP7695: Enterprise Data to Revenue Project Phase 2 (EDR2)  Year-5 Au
+    ✓ 39 chunks
+  BCP BCP8153: Enterprise Data to Revenue Project Phase 2 (EDR2)  Unplanned
+    ✓ 5 chunks
+  BCP BCP7874: Transportation System Network Replacement (TSNR)  M&O Resour
+    ✓ 8 chunks
+  BCP BCP7915: Cal/OSHA Data Modernization Project
+    ✓ 5 chunks
+  BCP BCP8008: Support Application Development, Modernization & Cloud Hosti
+    ✓ 3 chunks
+  BCP BCP8214: CalRecycle Integrated Information System (CRIIS)
+    ✓ 5 chunks
+  BCP BCP8340: Cradle-to-Career Data System: Career Passport Resources
+    ✓ 10 chunks
+  BCP BCP8339: California Compliance and Security Incident Reporting System
+    ✓ 5 chunks
+  BCP BCP7841: Digital ID Statewide Service Offering
+    ✓ 5 chunks
+  BCP BCP8227: California Law Enforcement Telecommunication System (CLETS):
+    ✓ 7 chunks
+  BCP BCP7783: Data Broker Deletion Request Opt-Out Platform
+    ✓ 8 chunks
+  BCP BCP8341: California Department of Technology Rate Increases
+    ✓ 4 chunks
+  BCP BCP8177: Public Works Information Technology System Enhancements
+    ✓ 7 chunks
+  BCP BCP7870: Enterprise Data Governance Technology Solution
+    ✓ 9 chunks
+  BCP BCP8303: LA28 Transportation Network  Creating a Mobility Legacy that
+    ✓ 12 chunks
+  BCP BCP7878: Electronic Benefit Transfer Project SUN Bucks Automation and
+    ✓ 3 chunks
+  BCP BCP8007: Maintenance and Operations Support for the Surveillance and 
+    ✓ 16 chunks
+  BCP BCP7767: Information Systems Division Growth & Sustainability
+    ✓ 14 chunks
+  BCP BCP7782: NATIONAL SEMICONDUCTOR TECHNOLOGY CENTER
+    ✓ 3 chunks
+  BCP BCP7944: Cybersecurity Reimbursement Increase
+    ✓ 5 chunks
+  BCP BCP8339: California Compliance & Security Incident Reporting System (
+    ✓ 5 chunks
+  BCP BCP7879: Statewide Project Management Office (IT Portfolio)
+    ✓ 7 chunks
+  BCP BCP8615: CalSTA Enterprise IT Portfolio Management Office
+    ✓ 6 chunks
+  BCP BCP8771: Agency Information Technology Operations
+    ✓ 10 chunks
+
+=== Local Files ===
+
+Done — 1821 chunks indexed.
